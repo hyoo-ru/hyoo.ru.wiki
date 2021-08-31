@@ -2,11 +2,11 @@ HyOO - гильдия гиперпрограммистов, которые пи�
 
 # Основные ссылки
 
-- Все доступные в онлайне приложения: https://apps.hyoo.ru
-- Все репозитории проектов: https://github.com/hyoo-ru
-- Обсуждения: https://t.me/mam_mol
-- Новостной канал: https://t.me/mol_news
-- Видео канал: https://www.youtube.com/channel/UCwRUyzIG4mC8uGhGQsn5FBQ
+- [Все доступные в онлайне приложения](https://apps.hyoo.ru)
+- [Все репозитории проектов](https://github.com/hyoo-ru)
+- [Обсуждения](https://t.me/mam_mol)
+- [Новостной канал](https://t.me/mol_news)
+- [Видео канал](https://www.youtube.com/channel/UCwRUyzIG4mC8uGhGQsn5FBQ)
 
 # Развитие
 
