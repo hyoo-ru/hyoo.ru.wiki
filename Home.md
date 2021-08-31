@@ -132,7 +132,7 @@ HyOO - гильдия гиперпрограммистов, которые пи�
 
 ## 2 место в [Moscow City Hack](https://moscityhack.innoagency.ru/01/)
 
-За пару суток с нуля разработали прототип мессенджера [$hyoo_talks](http://talks.hyoo.ru/).
+За пару суток с нуля разработали рабочий прототип встраиваемого мессенджера [$hyoo_talks](http://talks.hyoo.ru/) для Сбербанка.
 
 - [Видео-запись презентации.](https://youtu.be/sKW41NYklEI)
 
