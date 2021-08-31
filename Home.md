@@ -125,3 +125,23 @@ HyOO - гильдия гиперпрограммистов, которые пи�
 Это абстрактный сервис синхронизации состояний клиентов в реальном времени. Позволяет реализовывать коллаборативные приложения без написания собственного API сервера.
 
 Ближайший аналог: [FireBase](https://firebase.google.com/).
+
+# Истории успеха
+
+Успехов у нас не очень много, но всё же есть чему порадоваться.
+
+## 2 место в [Moscow City Hack](https://moscityhack.innoagency.ru/01/)
+
+За пару суток с нуля разработали прототип мессенджера [$hyoo_talks](http://talks.hyoo.ru/).
+
+- [Видео-запись презентации.](https://youtu.be/sKW41NYklEI)
+
+## 3 место в [Dev Hack](https://dev-hack.ru/)
+
+[Продемонстрировали](https://moldevhack.github.io/psb_portal/) работу нашей микрофронтендовой системы на примере ПромСвязьБанка.
+
+- [Видео-запись презентации.](https://youtu.be/hLWQwIXxqvM)
+
+## 1 место в [AC-VO-PPR-Hackathon](https://www.vedomosti.ru/press_releases/2020/08/21/programmnii-produkt-sovmestno-s-mgu-provel-onlain-hakaton-po-neirotehnologiyam-i-iskusstvennomu-intellektu)
+
+Реализовали [управление уличной стеллой жестами по веб-камере и голосом](https://ac-vo-ppr-hackathon.github.io/case2-mol-team-client/), на примере сайта [PiterJS](https://piterjs.org/).
