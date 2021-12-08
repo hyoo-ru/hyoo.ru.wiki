@@ -6,4 +6,4 @@ Some of our researches:
 
 2. [CROWD](https://github.com/hyoo-ru/crowd.hyoo.ru) - The state synchronization algorithm makes it very easy to make **offline-first** applications. It is easy to attach it to a regular textarea by few lines of code. It supports digital signatures and encryption, but is not a blockchain. We want to make [a version control system](https://www.youtube.com/watch?v=YXyaGe4N9oA) based on it, as well as a universal and private state synchronization server with a dynamic schema. And we [experimenting](https://www.youtube.com/watch?v=q6w4OK0zQrY) with **no-code** platform based on it.
 
-[More about us and our open source.](https://github-com.translate.goog/hyoo-ru/hyoo.ru/wiki?_x_tr_sl=ru&_x_tr_tl=en&_x_tr_hl=ru)
+[More about us and our open source.](https://github-com.translate.goog/hyoo-ru/hyoo.ru/wiki?_x_tr_sl=ru&_x_tr_tl=en&_x_tr_hl=ru) [Our story.](https://habr-com.translate.goog/ru/post/491120/?_x_tr_sl=ru&_x_tr_tl=en&_x_tr_hl=ru)
