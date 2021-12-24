@@ -17,7 +17,7 @@ HyOO - гильдия гиперпрограммистов, которые пи�
 
 # Карта
 
-![](https://habrastorage.org/webt/qa/h-/hk/qah-hkpu4rvg3p8i260wledt0o4.png)
+![](https://habrastorage.org/webt/c8/7r/d5/c87rd5wnuknnxgzsispq_yzrr1s.png)
 
 # Глобальные планы
 
