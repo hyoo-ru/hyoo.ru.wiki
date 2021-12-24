@@ -15,6 +15,10 @@ HyOO - гильдия гиперпрограммистов, которые пи�
 - [Новостной канал](https://t.me/mol_news)
 - [Видео канал](https://www.youtube.com/channel/UCwRUyzIG4mC8uGhGQsn5FBQ)
 
+# Карта
+
+![](https://habrastorage.org/webt/xh/qw/o_/xhqwo_cgklidyncipxzfgg5qzrq.png)
+
 # Глобальные планы
 
 - Сделать экосистему тесно интегрированных друг с другом приложений, которые легко в качестве виджетов встраивать в другие сайты.
