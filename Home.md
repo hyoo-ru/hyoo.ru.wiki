@@ -113,7 +113,7 @@ HyOO - гильдия гиперпрограммистов, которые пи�
 
 - [Презентация проекта](https://docs.google.com/presentation/d/1TRIj4h3nRva7gjBhQ6ff_Eu2fUQB5HA6B6eu4gpEZLI/edit?usp=sharing)
 - [Видео-пример создания менеджера задач не программистом.](https://youtu.be/q6w4OK0zQrY)
-- [Видео-презентация ранней версии.](ttps://youtu.be/LK2r_w2WVG4?list=PLXyFFhv8ucKTqaavXRjOCFNqoIzgdFdrN)
+- [Видео-презентация ранней версии.](https://youtu.be/LK2r_w2WVG4)
 
 ## [$hyoo_calc](https://calc.hyoo.ru/)
 
