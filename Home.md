@@ -135,6 +135,14 @@ HyOO - гильдия гиперпрограммистов, которые пи�
 
 - [Презентация проекта.](https://docs.google.com/presentation/d/18UKSwM0I55RqzlmJzTU7UDTmFlHIiJdcoYJRtE2jLpU/edit#slide=id.p)
 
+## $hyoo_nurse
+
+Статус: **Только идея**
+
+Это семейство мобильных приложений для координации работы медсестёр в стационаре, позволяющий существенно их разгрузить. Может быть отмасштабирован на официантов и других.
+
+- [Презентация проекта.](https://docs.google.com/presentation/d/1VLZ4-NtyqW3aWHIGv54pcCUFtEFE_GpqQvfdHZtCRII/edit?usp=sharing)
+
 ## $hyoo_crowd
 
 Статус: **Есть прототип**
