@@ -50,6 +50,6 @@
 
 # Ссылки
 
-- [Галерея приложений на $mol](https://apps.hyoo.ru)
+- [$mol Портал](https://mol.hyoo.ru/)
 - [Новостной канал в Telegram](https://t.me/mol_news)
 - [Видео канал на YouTube](https://www.youtube.com/channel/UCwRUyzIG4mC8uGhGQsn5FBQ)
